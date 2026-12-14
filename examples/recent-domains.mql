@@ -1,0 +1,7 @@
+-- MISP 3.0 + MispQL client. Plantilla de lectura; revisar permisos y soporte.
+SELECT uuid, event_id, value, timestamp
+FROM attributes
+WHERE type = 'domain'
+  AND timestamp >= '1d'
+ORDER BY id
+LIMIT 100;

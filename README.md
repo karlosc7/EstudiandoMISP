@@ -28,11 +28,18 @@ Limpieza de logs: primero simulación, después borrado explícito:
 
 ## Incluye
 
-- `docs/`: arquitectura, eventos, federación, workers/Redis, módulos, API, actualización, mantenimiento e integraciones.
+- `docs/`: arquitectura, eventos, federación, workers/Redis, módulos, API, actualización, mantenimiento, integraciones y novedades oficiales del blog.
+- `docs/11-novedades-blog-2026.md`: resumen de MISP 3.0, MispQL, STIX, módulos y zsazsa.
+- `docs/12-laboratorio-migracion-misp3.md`: checklist para ensayar migración 2.5 → 3.0.
+- `examples/recent-domains.mql`: consulta MispQL de ejemplo (requiere MISP 3.0).
 - `scripts/`: diagnóstico, estado de workers, backup y limpieza prudente de logs.
 - `examples/`: llamadas REST y ejemplo PyMISP de laboratorio.
 - `sql/`: inspección de esquema y ejemplo específico de corrección.
 - `assets/`: diagrama de arquitectura aportado.
+
+## Aviso de versiones: MISP 2.5 y MISP 3.0
+
+Este kit nació con procedimientos 2.5.x. El blog oficial anunció MISP 3.0 el 10/12/2026. **No mezcles comandos 2.5 y 3.0**: consulta `docs/11-novedades-blog-2026.md` y `docs/12-laboratorio-migracion-misp3.md`. La migración de base de datos a 3.0 es unidireccional y exige backup restaurable, laboratorio y ventana de mantenimiento.
 
 ## Seguridad
 
